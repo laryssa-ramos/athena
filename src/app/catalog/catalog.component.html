@@ -1,0 +1,196 @@
+<div class="main-content">
+  <div class="container-fluid">
+      <div class="row">
+          <div class="col-md-12">
+            <div class="col-md-12 d-flex justify-content-end">
+                <button mat-raised-button [routerLink]="['/catalog/new-book']" 
+                routerLinkActive="active"  class="btn btn-danger" >Adicionar Livro</button>
+             </div>
+              <div class="card">
+                  <div class="card-header card-header-danger"> 
+                      <h4 class="card-title">Catálogo de Livros</h4>
+                      <!-- <p class="card-category"> Here is a subtitle for this table</p> -->
+                  </div>
+                  <div class="card-body">
+                      <div class="table-responsive">
+                          <table class="table">
+                              <thead class=" text-danger">
+                                  <th>
+                                      Título 
+                                  </th>
+                                  <th>
+                                      Autor
+                                  </th>
+                                  <th>
+                                      Gênero
+                                  </th>
+                                  <th>
+                                      ISBN
+                                  </th>
+                                  <th>
+                                      Quantidade
+                                  </th>
+                                   <th>
+                                      Ações
+                                  </th>
+                              </thead>
+                              <tbody>
+                                  <tr>
+                                      <td>
+                                          O Gene Egoísta
+                                      </td>
+                                      <td>
+                                          Richard Dawkins
+                                      </td>
+                                      <td>
+                                          Ciência
+                                      </td>
+                                      <td>
+                                         978-0-307-47472-8	
+                                      </td>
+                                      <td>
+                                          3
+                                      </td>
+                                      <td class="td-actions text-success">
+                                        <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                            <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                     </td>
+                                  </tr>
+                                  <tr>
+                                      <td>
+                                         A Gaia Ciência
+                                      </td>
+                                      <td>
+                                          Friedrich Nietzsche
+                                      </td>
+                                      <td>
+                                          Filosofia
+                                      </td>
+                                      <td>
+                                         978-0-307-47472-8	
+                                      </td>
+                                      <td>
+                                          4
+                                      </td>
+                                      <td class="td-actions text-success">
+                                        <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                        <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                      <td>
+                                         A Morte no Nilo
+                                      </td>
+                                      <td>
+                                          Agatha Christie
+                                      </td>
+                                      <td>
+                                          Romance Policial
+                                      </td>
+                                      <td>
+                                          978-0-307-47472-8
+                                      </td>
+                                      <td>
+                                         2
+                                      </td>
+                                    <td class="td-actions text-success">
+                                       <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                        <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                      <td>
+                                          O Despertar Autêntico	
+                                      </td>
+                                      <td>
+                                         Adyashanti
+                                      </td>
+                                      <td>
+                                          Espiritualidade
+                                      </td>
+                                      <td>
+                                          978-0-307-47472-8
+                                      </td>
+                                      <td>
+                                         1
+                                      </td>
+                                       <td class="td-actions text-success">
+                                        <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                        <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                      <td>
+                                          Introdução à Economia
+                                      </td>
+                                      <td>
+                                         Gregory Mankiw
+                                      </td>
+                                      <td>
+                                          Economia
+                                      </td>
+                                      <td>
+                                          978-0-307-47472-8
+                                      </td>
+                                      <td class="text-primary">
+                                         5
+                                      </td>
+                                     <td class="td-actions text-success">
+                                         <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                        <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                      <td>
+                                          História do Brasil
+                                      </td>
+                                      <td>
+                                          Boris Fausto
+                                      </td>
+                                      <td>
+                                         História
+                                      </td>
+                                      <td>
+                                         978-0-307-47472-8
+                                      </td>
+                                      <td>
+                                          2
+                                      </td>
+                                       <td class="td-actions text-success">
+                                         <button mat-raised-button type="button" matTooltip="Editar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                        <i class="material-icons">edit</i>
+                                        </button>
+                                        <button mat-raised-button type="button" matTooltip="Emprestar" [matTooltipPosition]="'above'" class="btn btn-primary btn-link btn-sm btn-just-icon">
+                                                <i class="material-icons">book</i>
+                                        </button>
+                                    </td>
+                                  </tr>
+                              </tbody>
+                          </table>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
